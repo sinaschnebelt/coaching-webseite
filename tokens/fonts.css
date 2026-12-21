@@ -1,0 +1,10 @@
+/* ─────────────────────────────────────────────────────────────
+   Fonts
+   Wise Sans is proprietary. Substitutes:
+   - Display (hero, weight 900): Manrope 800/900 — captures the
+     geometric heaviness of Wise Sans.
+   - Sub-display + body: Inter (the brand's actual second face).
+   If you have licensed Wise Sans files, drop them in assets/fonts/
+   and add @font-face rules here, then update --font-display below.
+   ───────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Manrope:wght@600;700;800&display=swap');

@@ -1,0 +1,44 @@
+/* ─────────────────────────────────────────────────────────────
+   Typography — two-face ladder
+   Manrope (Wise Sans substitute, weight 800/900) for hero displays.
+   Inter (weight 400–600) for sub-displays, body, labels.
+   Weight 900 for the brand moment; weight 600 for everything else.
+   ───────────────────────────────────────────────────────────── */
+:root {
+  --font-display: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* font-size / line-height / weight / letter-spacing per scale step */
+  --display-mega-size: 126px;   --display-mega-lh: 107.1px;  --display-mega-weight: 900;
+  --display-xxl-size: 96px;     --display-xxl-lh: 81.6px;    --display-xxl-weight: 900;
+  --display-xl-size: 64px;      --display-xl-lh: 54.4px;     --display-xl-weight: 900;
+  --display-lg-size: 47px;      --display-lg-lh: 70.5px;     --display-lg-weight: 400;  --display-lg-ls: -0.108px;
+  --display-md-size: 40px;      --display-md-lh: 34px;       --display-md-weight: 900;
+  --display-sm-size: 32px;      --display-sm-lh: 38.4px;     --display-sm-weight: 600;  --display-sm-ls: -0.96px;
+  --display-xs-size: 24px;      --display-xs-lh: 31.2px;     --display-xs-weight: 600;  --display-xs-ls: -0.48px;
+
+  --body-lg-size: 20px;         --body-lg-lh: 30px;
+  --body-md-size: 16px;         --body-md-lh: 24px;
+  --body-sm-size: 14px;         --body-sm-lh: 20px;
+  --caption-size: 12px;         --caption-lh: 16px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-black: 900;
+}
+
+/* ── Type utility classes ── */
+.t-display-mega { font-family: var(--font-display); font-size: var(--display-mega-size); line-height: var(--display-mega-lh); font-weight: var(--display-mega-weight); color: var(--ink); }
+.t-display-xxl  { font-family: var(--font-display); font-size: var(--display-xxl-size);  line-height: var(--display-xxl-lh);  font-weight: var(--display-xxl-weight); color: var(--ink); }
+.t-display-xl   { font-family: var(--font-display); font-size: var(--display-xl-size);   line-height: var(--display-xl-lh);   font-weight: var(--display-xl-weight); color: var(--ink); }
+.t-display-lg   { font-family: var(--font-display); font-size: var(--display-lg-size);   line-height: var(--display-lg-lh);   font-weight: var(--display-lg-weight); letter-spacing: var(--display-lg-ls); color: var(--ink); }
+.t-display-md   { font-family: var(--font-display); font-size: var(--display-md-size);   line-height: var(--display-md-lh);   font-weight: var(--display-md-weight); color: var(--ink); }
+.t-display-sm   { font-family: var(--font-sans);    font-size: var(--display-sm-size);   line-height: var(--display-sm-lh);   font-weight: var(--display-sm-weight); letter-spacing: var(--display-sm-ls); color: var(--ink); }
+.t-display-xs   { font-family: var(--font-sans);    font-size: var(--display-xs-size);   line-height: var(--display-xs-lh);   font-weight: var(--display-xs-weight); letter-spacing: var(--display-xs-ls); color: var(--ink); }
+.t-body-lg      { font-family: var(--font-sans); font-size: var(--body-lg-size); line-height: var(--body-lg-lh); font-weight: 400; color: var(--body); }
+.t-body-md      { font-family: var(--font-sans); font-size: var(--body-md-size); line-height: var(--body-md-lh); font-weight: 400; color: var(--body); }
+.t-body-md-strong { font-family: var(--font-sans); font-size: var(--body-md-size); line-height: var(--body-md-lh); font-weight: 600; color: var(--ink); }
+.t-body-sm      { font-family: var(--font-sans); font-size: var(--body-sm-size); line-height: var(--body-sm-lh); font-weight: 400; color: var(--body); }
+.t-body-sm-strong { font-family: var(--font-sans); font-size: var(--body-sm-size); line-height: var(--body-sm-lh); font-weight: 600; color: var(--ink); }
+.t-caption      { font-family: var(--font-sans); font-size: var(--caption-size); line-height: var(--caption-lh); font-weight: 400; color: var(--mute); }

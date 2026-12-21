@@ -1,0 +1,26 @@
+/* ─────────────────────────────────────────────────────────────
+   Spacing & radius — 4px base unit
+   ───────────────────────────────────────────────────────────── */
+:root {
+  --space-xxs: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+
+  --radius-none: 0px;
+  --radius-sm: 8px;    /* inline pills, small badges */
+  --radius-md: 12px;   /* form inputs, smaller chrome */
+  --radius-lg: 16px;   /* mid-size cards */
+  --radius-xl: 24px;   /* canonical button + card radius */
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+
+  /* container */
+  --container-max: 1200px;
+  --band-pad-y: 48px;
+  --band-pad-x: 24px;
+}

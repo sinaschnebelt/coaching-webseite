@@ -1,0 +1,56 @@
+/* ─────────────────────────────────────────────────────────────
+   Colors — Wise-inspired palette
+   Base values + semantic aliases. One vivid lime-green accent,
+   sage-tinted neutrals, near-black ink with a hint of olive warmth.
+   ───────────────────────────────────────────────────────────── */
+:root {
+  /* ── Brand & accent ── */
+  --primary: #3cb179;          /* Professional emerald — brand identity colour */
+  --on-primary: #0e0f0c;       /* ink text on green */
+  --primary-active: #54c48d;   /* lighter emerald, active/hover */
+  --primary-neutral: #a0d8bd;  /* mid-saturation neutral fill */
+  --primary-pale: #e4f4ec;     /* lightest emerald — soft tints, badges */
+
+  /* ── CTA / action colour ── primary actions use the brand emerald ── */
+  --cta: var(--primary);
+  --cta-text: var(--on-primary);
+  --cta-border: var(--primary);
+
+  /* ── Ink / text ── */
+  --ink: #0e0f0c;              /* default text + headings */
+  --ink-deep: #163300;         /* deep forest ink on positive surfaces */
+  --body: #454745;             /* secondary body text */
+  --mute: #868685;             /* captions, placeholder, fine print */
+
+  /* ── Surface ── */
+  --canvas: #ffffff;           /* card interiors */
+  --canvas-soft: #e8ebe6;      /* sage page background — brand mood */
+
+  /* ── Semantic: positive ── */
+  --positive: #2ead4b;
+  --positive-deep: #054d28;
+
+  /* ── Semantic: warning ── */
+  --warning: #ffd11a;
+  --warning-deep: #b86700;
+  --warning-content: #4a3b1c;
+
+  /* ── Semantic: negative ── */
+  --negative: #d03238;
+  --negative-deep: #a72027;
+  --negative-darkest: #a7000d;
+  --negative-bg: #320707;
+
+  /* ── Tertiary illustration accents ── */
+  --accent-orange: #ffc091;
+  --accent-cyan: #38c8ff;
+
+  /* ── Semantic aliases ── */
+  --text-heading: var(--ink);
+  --text-body: var(--body);
+  --text-muted: var(--mute);
+  --surface-page: var(--canvas-soft);
+  --surface-card: var(--canvas);
+  --surface-dark: var(--ink);
+  --border-strong: var(--ink);
+}
